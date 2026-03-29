@@ -1,0 +1,15 @@
+[package]
+name = "lockfreequeue"
+version = "0.1.0"
+edition = "2021"
+description = "Michael–Scott lock-free queue with explicit atomics and epoch reclamation"
+
+[dependencies]
+crossbeam-epoch = "0.9"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "queue_bench"
+harness = false
